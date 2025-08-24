@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* * {
+          margin: 0%;
+          padding: 0%;
+        } */
+        html, body {
+          height: 100%;
+          width: 100%;
+        }
+        ul{
+            background-color: red;
+        }
+        li{
+            /* display: inline; */
+            list-style: square outside url('setimage');
+        }
+        header{
+            background-color: black;
+            color: white;
+            height: 50px;
+            position: sticky;
+            top: 0;
+            z-index: 1
+/*  bigger z index show uppar things like navbar aur somethinfg */
+        }
+        p{
+            text-align: center;
+            border: 2px solid red;
+        }
+        .container{
+            background-color: aqua;
+            height: 50vh;
+            /* 50px = (50 / 900) * 100 = 5.56vh */
+            /* Remaining = 100vh - 50vh (container) - ~5.56vh (header)≈ 44.44vh  */
+            width: 50vw;
+            margin:  auto;
+            /* border: 2px solid black; */
+            padding: 0px 34px;
+            /* position: relative; */
+
+        }
+        .box{
+            /* height: 200px; */
+            /* width: 200px; */
+            height: 200px;
+            width: 200px;
+            background-color: rgb(97, 12, 183);
+            color: white;
+            /* position: static;   doesn't work becouse its a default position if you want to change it use position realative to set top/ bottom/left/right kahi bhi le jao positioning karke */
+            /* position: relative; */
+            position: absolute;
+            /* position: fixed;  chat with us */ 
+            
+
+
+            /* top:0; */
+            /* bottom: 0; */
+            /* left: 0; */
+            /* right: 0; */
+            /* left: 856px; */
+            /* top: 50px; */
+            /* bottom: 50px;  */
+            /* this is important for put a button and logo in our website */
+        }
+        .box2{
+            height: 200px;
+            width: 200px;
+            background-color: rgb(169, 185, 27);
+            color: white;
+            /* position: static;   doesn't work becouse its a default position if you want to change it use position realative to set top/ bottom/left/right kahi bhi le jao positioning karke */
+            /* position: relative; */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Contact</li>
+            </ul>
+        </nav>
+    </header>
+    <div class="container">
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Assumenda at est nam similique error tempore repellat corporis. Aliquam reprehenderit, sunt nihil necessitatibus omnis vitae cumque quibusdam est illum culpa saepe, quaerat delectus quidem temporibus maxime dolorum, doloribus officiis iusto tenetur.</p>
+        <div class="box">
+            I am a box
+        </div>
+        <div class="box2">
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Rem, asperiores impedit dolorum eum magnam voluptas repellendus! Voluptate sed sequi vero, eveniet labore tenetur quas necessitatibus.
+        </div>
+    </div>
+    <ul>
+        <li>Apple</li>
+        <li>Banana</li>
+        <li>Oranges</li>
+    </ul>
+</body>
+</html>

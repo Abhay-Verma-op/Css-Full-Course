@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0%;
+        padding: 0%;
+      }
+      html,
+      body {
+        height: 100%;
+        width: 100%;
+      }
+      .box1 {
+        background-color: red;
+        margin: 20px;
+        height: 2340px;
+        width: 233px;
+        border: 2px solid black;
+        
+      }
+      .box2 {
+        background-color: aqua;
+        /* margin: 30px; This margin should be taken becouse its greater margin in terminal open both box  and is also called margin collapse */
+        height: 40px;
+        padding: 2px;
+        width:  100%;
+        border: 5px solid grey;
+        box-sizing: border-box;
+        /* box-sizing: content-box; */
+
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box1">
+      Lorem ipsum dolor, sit amet consectetur adipisicing elit. Hic, cupiditate
+      culpa dolorem reiciendis delectus ex illo veritatis eveniet asperiores
+      rerum eaque minima et, provident ea eos animi at suscipit possimus.
+      Reiciendis non aliquam totam? Reprehenderit, provident quos tenetur
+      aliquam repellat impedit ullam dolore molestias architecto.
+
+         <div class="box2">
+     
+    </div>
+
+    </div>
+ 
+  </body>
+</html>

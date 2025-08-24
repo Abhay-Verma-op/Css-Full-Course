@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+header {
+  /* background-color: red; */
+  /* height: 220px; */
+  height: 100vh;
+  width: 100%;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.279), rgba(0, 0, 0, 0.192)),
+    url(pexels-jvdm-1457842.jpg);
+  background-size: cover;
+  font-family: sans-serif;
+}
+nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  /* padding-top: 20px; */
+  height: 100px;
+  width: 100%;
+}
+
+.logo {
+  font-size: 30px;
+  color: white;
+  /* margin:0px 14px 0px 0px ; */
+  letter-spacing: 4px;
+}
+.menu ul {
+  list-style: none;
+  display: flex;
+  /* justify-content: space-between; */
+}
+.menu ul li a {
+  text-decoration: none;
+  list-style: none;
+  /* padding: 0px 15px; */
+  /* margin: 15px; */
+  padding: 0px 25px;
+  font-size: 25px;
+  color: white;
+  /* position: absolute; */
+  position: relative;
+}
+.menu a:before {
+    content: "";
+    position: absolute;
+    /* bottom: 0%; */
+    top: 0%;
+    left: 0%; 
+    width: 0%;
+    /* height: 3px; */
+    height: 100%;
+  /* background-color: red; */
+  border-bottom: 3px solid rgb(201, 188, 188);
+  color: white;
+  transition: 0.2s;
+}
+.menu a:hover::before{
+    width: 90%;
+}
+.booking {
+  color: white;
+  background-color: rgb(131, 16, 16);
+  padding: 10px 35px;
+  font-size: 20px;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+.booking:hover {
+  background: transparent;
+  border: 1px solid purple;
+}
+.h-txt{
+  /* max-width: 650px; */
+  position: absolute;
+    top: 50%;
+    left: 50%;
+        transform: translate(-50%,-50%); 
+    text-align: center;
+    color: white;
+    /* margin: 20px; */
+}
+.h-txt span{
+  letter-spacing: 3px;
+ 
+  font-size: 3.5em;
+  font-weight: bold;
+}
+.h-txt p{
+  font-size: 20px;
+}
+.h-txt ul li{
+  list-style: none;
+  /* gap: 20px; */
+  display: inline;
+  margin: 0 10px;
+  /* display: flex; */
+  /* justify-content: ; */
+}
+
+
+.h-txt ul li a{
+  text-decoration: none;
+  border:1px solid  aqua;
+  font: 20px;
+  border-radius: 20px;
+  padding: 15px 25px;
+  letter-spacing: 3px;
+  /* display: flex; */
+  display: inline-block;
+  color: rgb(243, 242, 235);
+  transition: 0.2s ease-in-out;
+  font-weight: bold;
+ }
+ .h-txt ul li a:hover{
+  /* width: 0px; */
+  background-color: aqua;
+  /* background: transparent; */
+/* border: 1px solid aqua; */
+ }
+/* .h-txt a{ */
+/* }  */

@@ -1,0 +1,18 @@
+* {
+  margin: 0%;
+  padding: 0%;
+}
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+.red{
+    background-color:rgba(18, 3, 135, 0.91); /* a stand for alpha  opacity 0 low 1 is high*/
+    height: 344px;
+    color: white;
+}
+.green{
+    background-color:#030bfc;  /* In google use hex color picker */
+    color: aqua;
+}
